@@ -1,2 +1,2 @@
-# Graphic_Calculator
-Graphic Calculator
+# Graphing Calculator
+
